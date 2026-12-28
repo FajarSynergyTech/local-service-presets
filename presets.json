@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "neutralFallback": {
+    "sectorName": "Local Services",
+    "leadLabel": "Enquiries",
+    "offerLabel": "Offers",
+    "bookingLabel": "Bookings"
+  },
+  "presets": [
+    {
+      "id": "fitness_wellness",
+      "sectorName": "Wellness & Fitness",
+      "leadLabel": "Trial Enquiries",
+      "offerLabel": "Membership Offers",
+      "bookingLabel": "Class Bookings",
+      "terminology": {
+        "organization": "Studio",
+        "member": "Member",
+        "customer": "Customer",
+        "staff": "Trainer",
+        "offering": "Class",
+        "session": "Class",
+        "group": "Group",
+        "billingCycle": "Renewal"
+      }
+    },
+    {
+      "id": "clinics_rehab",
+      "sectorName": "Clinics & Rehab",
+      "leadLabel": "Patient Enquiries",
+      "offerLabel": "Consultation Packages",
+      "bookingLabel": "Appointments",
+      "terminology": {
+        "organization": "Clinic",
+        "member": "Patient",
+        "customer": "Client",
+        "staff": "Practitioner",
+        "offering": "Care Plan",
+        "session": "Appointment",
+        "group": "Care Group",
+        "billingCycle": "Care Plan"
+      }
+    },
+    {
+      "id": "arts_skills",
+      "sectorName": "Arts & Skills",
+      "leadLabel": "Learner Enquiries",
+      "offerLabel": "Batch & Workshop Offers",
+      "bookingLabel": "Trial Sessions",
+      "terminology": {
+        "organization": "Institute",
+        "member": "Learner",
+        "customer": "Customer",
+        "staff": "Instructor",
+        "offering": "Course",
+        "session": "Cohort",
+        "group": "Cohort",
+        "billingCycle": "Term"
+      }
+    },
+    {
+      "id": "sports_performance",
+      "sectorName": "Sports Centers",
+      "leadLabel": "Athlete Enquiries",
+      "offerLabel": "Camp & Batch Offers",
+      "bookingLabel": "Trial Assessments",
+      "terminology": {
+        "organization": "Sports Center",
+        "member": "Athlete",
+        "customer": "Member",
+        "staff": "Coach",
+        "offering": "Program",
+        "session": "Session",
+        "group": "Batch",
+        "billingCycle": "Term"
+      }
+    },
+    {
+      "id": "home_local_services",
+      "sectorName": "Home & Interiors",
+      "leadLabel": "Project Enquiries",
+      "offerLabel": "Seasonal Packages",
+      "bookingLabel": "Site Visits",
+      "terminology": {
+        "organization": "Business",
+        "member": "Client",
+        "customer": "Customer",
+        "staff": "Specialist",
+        "offering": "Service",
+        "session": "Visit",
+        "group": "Team",
+        "billingCycle": "Milestone"
+      }
+    }
+  ]
+}

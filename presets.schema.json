@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/FajarSynergyTech/local-service-presets/blob/main/presets.schema.json",
+  "title": "Local Service Business Presets",
+  "type": "object",
+  "required": ["schemaVersion", "neutralFallback", "presets"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "neutralFallback": {
+      "$ref": "#/$defs/labels"
+    },
+    "presets": {
+      "type": "array",
+      "minItems": 5,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "sectorName",
+          "leadLabel",
+          "offerLabel",
+          "bookingLabel",
+          "terminology"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z]+(?:_[a-z]+)*$"
+          },
+          "sectorName": { "type": "string", "minLength": 1 },
+          "leadLabel": { "type": "string", "minLength": 1 },
+          "offerLabel": { "type": "string", "minLength": 1 },
+          "bookingLabel": { "type": "string", "minLength": 1 },
+          "terminology": {
+            "type": "object",
+            "required": [
+              "organization",
+              "member",
+              "customer",
+              "staff",
+              "offering",
+              "session",
+              "group",
+              "billingCycle"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "organization": { "type": "string", "minLength": 1 },
+              "member": { "type": "string", "minLength": 1 },
+              "customer": { "type": "string", "minLength": 1 },
+              "staff": { "type": "string", "minLength": 1 },
+              "offering": { "type": "string", "minLength": 1 },
+              "session": { "type": "string", "minLength": 1 },
+              "group": { "type": "string", "minLength": 1 },
+              "billingCycle": { "type": "string", "minLength": 1 }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "labels": {
+      "type": "object",
+      "required": ["sectorName", "leadLabel", "offerLabel", "bookingLabel"],
+      "additionalProperties": false,
+      "properties": {
+        "sectorName": { "type": "string", "minLength": 1 },
+        "leadLabel": { "type": "string", "minLength": 1 },
+        "offerLabel": { "type": "string", "minLength": 1 },
+        "bookingLabel": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "@fajarsynergytech/local-service-presets",
+  "version": "1.0.0",
+  "description": "Canonical JSON schema, TypeScript, and Dart codecs for local service business presets and neutral fallback labels.",
+  "type": "module",
+  "license": "MIT",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./presets.json": "./presets.json",
+    "./presets.schema.json": "./presets.schema.json"
+  },
+  "scripts": {
+    "test": "node --test test/presets.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
